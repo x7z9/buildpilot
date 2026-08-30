@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f7f5f0;
+    color: #292524;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Natural Tones Architectural CAD Grid backgrounds */
+.cad-grid-pattern {
+  background-size: 20px 20px, 100px 100px;
+  background-image: 
+    linear-gradient(to right, rgba(120, 95, 75, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(120, 95, 75, 0.04) 1px, transparent 1px),
+    linear-gradient(to right, rgba(120, 95, 75, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(120, 95, 75, 0.09) 1px, transparent 1px);
+}
+
+.cad-dark-grid-pattern {
+  background-size: 20px 20px, 100px 100px;
+  background-image: 
+    linear-gradient(to right, rgba(235, 225, 210, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(235, 225, 210, 0.04) 1px, transparent 1px),
+    linear-gradient(to right, rgba(235, 225, 210, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(235, 225, 210, 0.08) 1px, transparent 1px);
+}
+
+/* Natural earthy delicate scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 100, 80, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 100, 80, 0.35);
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-page {
+    page-break-after: always;
+    break-after: page;
+  }
+}
+
+

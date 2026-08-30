@@ -1,0 +1,6 @@
+{
+  "name": "Indian Building Design System",
+  "description": "Production-grade Indian building planning, NBC 2016 & IS code compliance, 7-concept 2D CAD generation, interactive drafting editor, and PDF/DXF documentation system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
